@@ -1,0 +1,157 @@
+/* Centering the card */
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: rgba(236, 151, 151, 0.5);
+  width: 1700px;
+  margin-left: -90px;
+}
+
+/* Card Styling */
+.login-card {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  width: 350px;
+  text-align: center;
+}
+
+/* Title */
+.login-title {
+  margin-bottom: 15px;
+  font-size: 24px;
+  color: #333;
+  color: black !important;
+
+}
+
+/* Input Fields */
+.login-input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px ;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 16px;
+  margin-left: 54px;
+}
+
+/* Button */
+.login-button {
+  width: 100%;
+  padding: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+padding-top: -50px;}
+
+.login-button:hover {
+  background-color: #0056b3;
+}
+
+/* Signup Text */
+.signup-text {
+  margin-top: 10px;
+  font-size: 14px;
+  color: black;
+}
+
+/* Signup Link */
+.signup-link {
+  color: #007bff;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.signup-link:hover {
+  text-decoration: underline;
+}
+/* Home Button Styles */
+.home-button1 {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: #ff6b6b;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 2px 2px 10px rgba(0, 0, 0, 0.2);
+  }
+  
+  .home-button1:hover {
+    background-color: #e63946;
+    transform: scale(1.05);
+  }
+  .login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .login-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  .login-title {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  .login-input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+  }
+  
+  .login-button {
+    width: 100%;
+    padding: 10px;
+    background-color: #28a745;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
+  .login-button:disabled {
+    background-color: #ccc;
+  }
+  
+  .signup-text {
+    text-align: center;
+    margin-top: 15px;
+  }
+  
+  .signup-link {
+    color: #007bff;
+  }
+  
+  .home-button1 {
+    /* position: absolute; */
+    top: 10px;
+    left: 10px;
+    text-decoration: none;
+    color: #007bff;
+    width: 50px;
+    margin-left: 92%;
+  }

@@ -1,0 +1,404 @@
+/* frontend/Home.css */
+/* (Keeping all previous styles intact, only updating success section) */
+
+/* General Styling */
+.container {
+  font-family: "Poppins", sans-serif;
+  padding: 20px;
+  background-color: #f4f4f4;
+  width: 100vw;
+  margin: 0 auto;
+  color: black;
+  transition: filter 0.3s ease;
+}
+.container.blur {
+  filter: blur(5px);
+}
+
+/* Section Styling */
+.ticket-category {
+  margin-bottom: 50px;
+  text-align: center;
+  color: black;
+}
+.ticket-category h2 {
+  color: black !important;
+}
+h2 {
+  font-size: 28px;
+  border-bottom: 4px solid #ff6600;
+  display: inline-block;
+  padding-bottom: 6px;
+  margin-bottom: 25px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: black !important;
+}
+
+/* Ticket List */
+.ticket-list {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  padding: 15px 0;
+  scrollbar-width: thin;
+  scrollbar-color: #ff6600 #ddd;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 10px;
+  color: black;
+  max-width: 100%;
+}
+.ticket-list::-webkit-scrollbar {
+  height: 8px;
+}
+.ticket-list::-webkit-scrollbar-thumb {
+  background-color: #ff6600;
+  border-radius: 10px;
+}
+.ticket-list::-webkit-scrollbar-track {
+  background-color: #ddd;
+}
+
+/* Ticket Cards */
+.ticket-card {
+  width: 280px;
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0px 5px 12px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+  color: black;
+  font-size: 16px;
+  overflow: hidden;
+  scroll-snap-align: start;
+}
+.ticket-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 8px 18px rgba(0, 0, 0, 0.25);
+}
+.ticket-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.details {
+  font-size: 15px;
+  color: #444;
+  margin: 8px 0;
+}
+.price {
+  color: #ff6600;
+  font-weight: bold;
+  font-size: 20px;
+  margin: 10px 0;
+}
+.buy-now {
+  background: #ff6600;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background 0.3s ease-in-out, transform 0.2s;
+  display: inline-block;
+}
+.buy-now:hover {
+  background: #cc5200;
+  transform: scale(1.07);
+}
+
+/* Modal Styles */
+.modal-overlay1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 35vw;
+  height: 90vh;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 1000;
+  margin-left: 480px;
+  padding-left: 0;
+  margin-top: 87px;
+}
+.form-group1 .small-textarea {
+  width: 450px;
+  color: black;
+}
+.modal-content1 {
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 30px;
+  box-shadow: 0px 15px 30px rgba(0, 0, 0, 0.3);
+  background: linear-gradient(135deg, #ffffff 0%, #f8f8f8 100%);
+  animation: slideIn 0.4s ease-out;
+  position: relative;
+  overflow-y: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  max-width: 600px;
+  width: 90%;
+  margin-top: 0;
+  padding-top: 0;
+  overflow-x: hidden;
+  border-radius: 12px;
+}
+.modal-content1 > * {
+  flex-shrink: 0;
+}
+@keyframes slideIn {
+  from {
+    transform: translateY(-60px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+.modal-content1 h3 {
+  color: #ff6600;
+  margin-bottom: 15px;
+  text-align: center;
+  font-size: 18px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  flex-shrink: 0;
+  text-shadow: 0 1px 2px rgba(255, 102, 0, 0.2);
+}
+.form-group1 {
+  margin-bottom: 12px;
+}
+.form-group1 input,
+.form-group1 textarea,
+.form-group1 select {
+  width: 100%;
+  max-width: 100%;
+  padding: 10px;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  font-size: 12px;
+  font-family: "Poppins", sans-serif;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.2s ease;
+  background-color: #fafafa;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+.form-group1 input:focus,
+.form-group1 textarea:focus,
+.form-group1 select:focus {
+  border-color: #ff6600;
+  box-shadow: 0 0 8px rgba(255, 102, 0, 0.4), inset 0 2px 4px rgba(255, 102, 0, 0.1);
+  outline: none;
+  transform: scale(1.02);
+  width: 100%;
+}
+.form-group1 textarea {
+  height: 50px;
+  resize: none;
+}
+
+/* QR Code Styling */
+.qr-code {
+  text-align: center;
+  margin: 15px 0;
+  padding: 12px;
+  background: #fafafa;
+  border-radius: 12px;
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.1);
+  flex-shrink: 0;
+  height: 160px;
+  margin-top: -20px;
+  margin-bottom: -20px;
+}
+.qr-code img {
+  width: 130px;
+  height: 130px;
+  border-radius: 10px;
+  border: 2px solid #ff6600;
+  transition: transform 0.3s ease;
+}
+.qr-code img:hover {
+  transform: scale(1.05);
+}
+.qr-code p {
+  margin-top: 10px;
+  color: #333;
+  font-weight: 500;
+  font-size: 12px;
+}
+
+/* UPI Link Styling */
+.qr-code.upi-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 160px;
+}
+.qr-code.upi-link a {
+  font-family: "Dancing Script", cursive;
+  font-size: 20px;
+  color: #ff6600;
+  text-decoration: none;
+  padding: 8px 16px;
+  border: 2px solid #ff6600;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+.qr-code.upi-link a:hover {
+  background-color: #ff6600;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Card Progress Styling */
+.qr-code.card-progress {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 160px;
+}
+.qr-code.card-progress p {
+  font-family: "Roboto", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  color: #333;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #ff6600, #e65c00);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Form Actions */
+.form-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-top: 15px;
+  flex-shrink: 0;
+}
+.submit-btn,
+.cancel-btn {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+  font-family: "Poppins", sans-serif;
+  min-width: 110px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.submit-btn {
+  background-color: #ff6600;
+  color: white;
+  border: 2px solid #ff6600;
+  max-width: 20vw;
+  padding-left: 30px;
+  margin-left: 20%;
+}
+.form-actions .submit-btn {
+  margin-left: 10px;
+}
+.submit-btn:hover {
+  background-color: #e65c00;
+  transform: scale(1.05);
+  box-shadow: 0 6px 18px rgba(255, 102, 0, 0.4);
+}
+.cancel-btn {
+  background-color: #666;
+  color: white;
+  border: 2px solid #666;
+  max-width: 20vw;
+  height: 40px;
+  margin-top: -5px;
+  margin-left: 20px;
+}
+.cancel-btn:hover {
+  background-color: #555;
+  transform: scale(1.05);
+  box-shadow: 0 6px 18px rgba(102, 102, 102, 0.4);
+}
+
+/* Success Styling */
+.success {
+  text-align: center;
+  animation: fadeIn 0.5s ease-in;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+.checkmark {
+  font-size: 60px; /* Bigger */
+  color: #ff6600;
+  background: linear-gradient(45deg, #ff6600, #e65c00); /* Gradient */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: bounceIn 0.8s ease-out;
+  text-shadow: 0 2px 4px rgba(255, 102, 0, 0.5);
+}
+@keyframes bounceIn {
+  0% { transform: scale(0); opacity: 0; }
+  50% { transform: scale(1.2); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.success-message h3 {
+  color: #ff6600;
+  margin: 15px 0 10px;
+  font-size: 18px;
+  font-weight: 600;
+  text-shadow: 0 1px 2px rgba(255, 102, 0, 0.2);
+}
+.success-message p {
+  color: #444;
+  font-size: 14px;
+}
+
+/* Footer */
+.footer {
+  background-color: #222;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  margin-top: 50px;
+  border-radius: 10px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.social-media {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 10px;
+}
+.social-media a {
+  color: white;
+  font-size: 24px;
+  transition: transform 0.3s ease;
+}
+.social-media a:hover {
+  transform: scale(1.2);
+}
+.contact p {
+  font-size: 14px;
+  margin: 5px 0;
+  color: #ddd;
+}

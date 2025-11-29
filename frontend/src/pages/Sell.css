@@ -1,0 +1,313 @@
+/* Reset default styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+  /* Removed overflow-y: hidden from body */
+}
+
+/* Ticket Form Container */
+.ticket-form-container {
+  /* min-height: 90vh; */
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ff758c, #4ecdc4);
+  position: relative;
+  height: 99vh;
+  overflow-y: hidden;
+}
+
+/* Ticket Form Wrapper */
+.ticket-form-wrapper {
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 800px;
+  /* min-height: 80vh; */
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  transition: transform 0.3s ease;
+  margin-top: 5.625rem;
+  overflow-x: hidden; /* Added overflow-x: hidden */
+  overflow-y: hidden; /* Updated to hidden instead of just overflow-y */
+}
+
+.ticket-form-wrapper-left {
+  transform: translateX(-25rem);
+}
+
+/* Ticket Form Title */
+.ticket-form-title {
+  text-align: center;
+  color: #004d40;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0.625rem 0 0.9375rem;
+  text-transform: uppercase;
+  border-bottom: 2px solid #ff4500;
+  padding-bottom: 0.625rem;
+}
+
+/* Ticket Form Content */
+.ticket-form-content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.9375rem;
+  flex-grow: 1;
+}
+
+/* Ticket Form Private */
+.ticket-form-private {
+  margin-top: 0.625rem;
+}
+
+/* Ticket Form Field */
+.ticket-form-field {
+  display: flex;
+  flex-direction: column;
+  width: 18.75rem;
+  padding-left: 2.1875rem;
+}
+
+.ticket-full-width {
+  grid-column: 1 / -1;
+  width: 100%;
+}
+
+/* Labels */
+label {
+  font-weight: 600;
+  color: #004d40;
+  font-size: 0.75rem;
+  margin: -0.3125rem 0 0 0.3125rem;
+}
+
+/* Inputs and Selects */
+input,
+select {
+  width: 100%;
+  padding: 0.625rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  background-color: #ffffff;
+  color: #333333;
+  transition: border-color 0.3s ease;
+  box-sizing: border-box;
+}
+
+input:focus,
+select:focus {
+  border-color: #ff4500;
+  outline: none;
+}
+
+input[type="file"] {
+  padding: 0.5rem 0;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: #ffffff;
+  color: #666666;
+}
+
+/* Ticket Submit Button */
+.ticket-submit-btn {
+  background: #ff4500;
+  color: #ffffff;
+  padding: 0.75rem 1.25rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+  width: 92%;
+  margin-right: 20%;
+  margin-left: auto;
+}
+
+.ticket-submit-btn:hover {
+  background: #e63a00;
+  transform: translateY(-2px);
+}
+
+.ticket-submit-btn:disabled {
+  background: #cccccc;
+  cursor: not-allowed;
+}
+
+/* Ticket Terms Field */
+.ticket-terms-field label {
+  display: flex;
+  align-items: center;
+  font-size: 0.875rem;
+  color: #004d40;
+  margin: -0.8125rem 0 -0.8125rem -7.5rem;
+  margin-left: -110px;
+}
+
+.ticket-terms-link-text {
+  color: #ff4500;
+  text-decoration: underline;
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.ticket-terms-link-text:hover {
+  color: #e63a00;
+}
+
+.ticket-para1 {
+  margin-left: -8.125rem;
+}
+
+.ticket-para2 {
+  margin-left: 0.625rem;
+}
+
+/* Messages */
+.ticket-error-message {
+  color: #ff4500;
+  text-align: center;
+  margin: 0.625rem 0;
+}
+
+.ticket-success-message {
+  color: #004d40;
+  text-align: center;
+  margin: 0.625rem 0;
+}
+
+.ticket-checkbox-message {
+  color: #ff4500;
+  font-size: 0.75rem;
+  margin-top: 0.3125rem;
+}
+
+/* Ticket Modal Overlay */
+.ticket-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Ticket Modal Box */
+.ticket-modal-box {
+  background: #ffffff;
+  padding: 1.25rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  width: 25rem;
+  max-height: 90vh;
+  overflow-x: hidden; /* Added overflow-x: hidden */
+  overflow-y: hidden; /* Updated to hidden instead of auto */
+  margin-right: 1.25rem;
+}
+
+.ticket-modal-box h3 {
+  color: #004d40;
+  font-size: 1.25rem;
+  margin-bottom: 0.9375rem;
+  text-align: center;
+}
+
+.ticket-modal-box p {
+  color: #333333;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  margin-bottom: 1.25rem;
+  padding: 0.625rem;
+}
+
+/* Ticket Modal Buttons */
+.ticket-modal-btn {
+  background: #ff4500;
+  color: #ffffff;
+  padding: 0.75rem 1.25rem;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+  width: 100%;
+  margin-top: 0.625rem;
+}
+
+.ticket-modal-btn:hover {
+  background: #e63a00;
+  transform: translateY(-2px);
+}
+
+.ticket-modal-btn-secondary {
+  background: #666666;
+}
+
+.ticket-modal-btn-secondary:hover {
+  background: #555555;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .ticket-form-wrapper {
+    padding: 0.9375rem;
+    min-height: auto;
+    max-width: 95%;
+    margin-top: 3rem;
+    overflow-x: hidden; /* Ensure it remains hidden on mobile */
+    overflow-y: hidden; /* Ensure it remains hidden on mobile */
+  }
+
+  .ticket-form-content {
+    grid-template-columns: 1fr;
+    gap: 0.625rem;
+  }
+
+  .ticket-form-field {
+    width: 100%;
+    padding-left: 0;
+  }
+
+  .ticket-form-title {
+    font-size: 1.25rem;
+    margin: 0.5rem 0 0.75rem;
+  }
+
+  .ticket-form-wrapper-left {
+    transform: translateX(-18.75rem);
+  }
+
+  .ticket-terms-field label {
+    margin-left: 0;
+  }
+
+  .ticket-para1 {
+    margin-left: 0;
+  }
+
+  .ticket-modal-box {
+    width: 18.75rem;
+    margin-right: 0.625rem;
+    overflow-x: hidden; /* Ensure it remains hidden on mobile */
+    overflow-y: hidden; /* Ensure it remains hidden on mobile */
+  }
+
+  .ticket-submit-btn {
+    width: 100%;
+    margin-right: 0;
+    margin-left: 0;
+  }
+}

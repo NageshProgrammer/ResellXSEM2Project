@@ -1,0 +1,215 @@
+body {
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+}
+
+.home-container {
+  text-align: center;
+  color: black;
+  background-color: #121212;
+  width: 100vw;
+}
+
+.header2 {
+  margin: 20px 0;
+  font-size: 26px;
+  text-transform: uppercase;
+  font-weight: bold;
+  color: white !important;
+}
+
+.ticket-list {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  padding: 15px;
+  justify-content: center;
+  cursor: pointer;
+}
+
+img {
+  width: 100%;
+}
+
+.front {
+  position: relative;
+  height: 80vh;
+  width: 100%;
+
+}
+
+.front-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: relative;
+}
+
+.front-image::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 50%;
+  height: 100%;
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0) 100%);
+  z-index: 1;
+  filter: blur(5px);
+  pointer-events: none;
+}
+
+.front-overlay {
+  position: absolute;
+  top: 27%;
+  left: 20%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: white;
+  /* background: rgba(0, 0, 0, 0.7); */
+  padding: 30px 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.5);
+  /* border: 2px solid #00aced; */
+  z-index: 2;
+}
+
+.front-overlay h1 {
+  font-size: 3em;
+  font-weight: 700;
+  margin-bottom: 15px;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+  color: #f0e6d2;
+  animation: fadeInDown 1s ease-out;
+}
+
+.front-overlay p {
+  font-size: 1.3em;
+  margin-bottom: 25px;
+  color: #ddd;
+  animation: fadeInUp 1s ease-out 0.5s backwards;
+}
+
+.front-overlay a {
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.front-overlay button {
+  padding: 12px 25px;
+  font-size: 1.1em;
+  cursor: pointer;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.4);
+  transition: all 0.3s ease;
+}
+
+.front-overlay button:hover {
+  background: #555;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+}
+
+.ticket-list::-webkit-scrollbar {
+  display: none;
+}
+
+.ticket-box {
+  width: 180px;
+  padding: 12px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(255, 255, 255, 0.2);
+  transition: transform 0.3s ease-in-out;
+  background: #1e1e1e;
+  color: #ffffff;
+  text-align: center;
+}
+
+.ticket-box img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.ticket-box:hover {
+  transform: scale(1.1);
+}
+
+.services-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  cursor: pointer;
+  flex-wrap: wrap;
+}
+
+.services-list li {
+  background: #282828;
+  padding: 12px 18px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  font-weight: bold;
+  transition: 0.3s ease-in-out;
+}
+
+.services-list li:hover {
+  background: #00aced;
+  color: #121212;
+}
+
+.footer {
+  margin-top: 40px;
+  padding: 25px;
+  background: #000;
+  color: white;
+  text-align: center;
+  font-size: 14px;
+  border-top: 2px solid #00aced;
+}
+
+.footer a {
+  color: #00aced;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.footer a:hover {
+  color: #ffffff;
+}
+
+.social-icon {
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
